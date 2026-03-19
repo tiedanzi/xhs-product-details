@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(cd:*)",
+      "Bash(docker ps:*)",
+      "Bash(docker compose:*)",
+      "Bash(docker start:*)",
+      "Bash(curl:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker images:*)"
+    ]
+  }
+}
